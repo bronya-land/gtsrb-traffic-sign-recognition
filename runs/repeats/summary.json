@@ -1,0 +1,344 @@
+{
+  "note": "seed 42 为首轮实验，seed 123/2024 为补跑；同一个 seed 下三个模型使用相同的训练/验证清单和同一份每类最多 200 张的训练子集（子集抽样也由 seed 控制）。std 为样本标准差；n=3 时仅作波动幅度描述，不构成强统计结论。",
+  "runs": [
+    {
+      "seed": 42,
+      "model_key": "tsr_base",
+      "model": "TSR-BaseCNN",
+      "run_dir": "runs/tsr_base",
+      "num_params": 1250059,
+      "best_epoch": 27,
+      "stopped_early": false,
+      "epochs_trained": 30,
+      "train_seconds": 881.0400000000001,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9979354354354354,
+      "val_macro_f1": 0.9982346894145526,
+      "test_acc": 0.9814726840855107,
+      "test_macro_f1": 0.9751942167405738,
+      "test_weighted_f1": 0.9814702331508549,
+      "test_loss": 0.16170306071249718
+    },
+    {
+      "seed": 123,
+      "model_key": "tsr_base",
+      "model": "TSR-BaseCNN",
+      "run_dir": "runs/repeats/seed_123/tsr_base",
+      "num_params": 1250059,
+      "best_epoch": 27,
+      "stopped_early": false,
+      "epochs_trained": 30,
+      "train_seconds": 865.4900000000001,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9986861861861862,
+      "val_macro_f1": 0.9990842749001356,
+      "test_acc": 0.9823436262866192,
+      "test_macro_f1": 0.9777863795066788,
+      "test_weighted_f1": 0.982472267684499,
+      "test_loss": 0.15932566942153048
+    },
+    {
+      "seed": 2024,
+      "model_key": "tsr_base",
+      "model": "TSR-BaseCNN",
+      "run_dir": "runs/repeats/seed_2024/tsr_base",
+      "num_params": 1250059,
+      "best_epoch": 28,
+      "stopped_early": false,
+      "epochs_trained": 30,
+      "train_seconds": 802.0,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9986861861861862,
+      "val_macro_f1": 0.9993183966413501,
+      "test_acc": 0.9837688044338876,
+      "test_macro_f1": 0.9804083715690173,
+      "test_weighted_f1": 0.9837930762205115,
+      "test_loss": 0.1589092943324801
+    },
+    {
+      "seed": 42,
+      "model_key": "tsr_ms",
+      "model": "TSR-MSNet",
+      "run_dir": "runs/tsr_ms",
+      "num_params": 1299211,
+      "best_epoch": 28,
+      "stopped_early": false,
+      "epochs_trained": 30,
+      "train_seconds": 880.9900000000001,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9988738738738738,
+      "val_macro_f1": 0.9994001850253789,
+      "test_acc": 0.9832145684877276,
+      "test_macro_f1": 0.9747944795454717,
+      "test_weighted_f1": 0.9833249092508297,
+      "test_loss": 0.16919913534030778
+    },
+    {
+      "seed": 123,
+      "model_key": "tsr_ms",
+      "model": "TSR-MSNet",
+      "run_dir": "runs/repeats/seed_123/tsr_ms",
+      "num_params": 1299211,
+      "best_epoch": 26,
+      "stopped_early": false,
+      "epochs_trained": 30,
+      "train_seconds": 868.68,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9983108108108109,
+      "val_macro_f1": 0.9990488664680323,
+      "test_acc": 0.9752969121140143,
+      "test_macro_f1": 0.9640368471651829,
+      "test_weighted_f1": 0.9753771279895543,
+      "test_loss": 0.19248005543213842
+    },
+    {
+      "seed": 2024,
+      "model_key": "tsr_ms",
+      "model": "TSR-MSNet",
+      "run_dir": "runs/repeats/seed_2024/tsr_ms",
+      "num_params": 1299211,
+      "best_epoch": 26,
+      "stopped_early": false,
+      "epochs_trained": 30,
+      "train_seconds": 801.1899999999999,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9983108108108109,
+      "val_macro_f1": 0.9980811892721155,
+      "test_acc": 0.9784639746634997,
+      "test_macro_f1": 0.9649997168959639,
+      "test_weighted_f1": 0.978498792236962,
+      "test_loss": 0.17858507739865204
+    },
+    {
+      "seed": 42,
+      "model_key": "tsr_cbam",
+      "model": "TSR-CBAMNet",
+      "run_dir": "runs/tsr_cbam",
+      "num_params": 1261331,
+      "best_epoch": 25,
+      "stopped_early": false,
+      "epochs_trained": 30,
+      "train_seconds": 912.2299999999999,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9983108108108109,
+      "val_macro_f1": 0.9991327017571654,
+      "test_acc": 0.9748218527315915,
+      "test_macro_f1": 0.9640035005948643,
+      "test_weighted_f1": 0.9749381987896025,
+      "test_loss": 0.16885728905197184
+    },
+    {
+      "seed": 123,
+      "model_key": "tsr_cbam",
+      "model": "TSR-CBAMNet",
+      "run_dir": "runs/repeats/seed_123/tsr_cbam",
+      "num_params": 1261331,
+      "best_epoch": 26,
+      "stopped_early": false,
+      "epochs_trained": 30,
+      "train_seconds": 912.1400000000002,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9984984984984985,
+      "val_macro_f1": 0.9991510068436248,
+      "test_acc": 0.9806017418844022,
+      "test_macro_f1": 0.9712877771318168,
+      "test_weighted_f1": 0.9807106124800037,
+      "test_loss": 0.15181337628021
+    },
+    {
+      "seed": 2024,
+      "model_key": "tsr_cbam",
+      "model": "TSR-CBAMNet",
+      "run_dir": "runs/repeats/seed_2024/tsr_cbam",
+      "num_params": 1261331,
+      "best_epoch": 25,
+      "stopped_early": false,
+      "epochs_trained": 30,
+      "train_seconds": 845.64,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9981231231231231,
+      "val_macro_f1": 0.9981466495932024,
+      "test_acc": 0.982185273159145,
+      "test_macro_f1": 0.9695433883545307,
+      "test_weighted_f1": 0.9824000238211874,
+      "test_loss": 0.1479991495585687
+    }
+  ],
+  "aggregates": [
+    {
+      "model_key": "tsr_base",
+      "model": "TSR-BaseCNN",
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "num_params": 1250059,
+      "val_acc": [
+        0.9984359359359359,
+        0.0004334461480402979
+      ],
+      "val_macro_f1": [
+        0.9988791203186794,
+        0.0005702382309812545
+      ],
+      "test_acc": [
+        0.9825283716020058,
+        0.0011591549884401083
+      ],
+      "test_macro_f1": [
+        0.9777963226054233,
+        0.0026070916348787053
+      ],
+      "test_weighted_f1": [
+        0.9825785256852885,
+        0.0011650613947821486
+      ],
+      "best_epoch": [
+        27.333333333333332,
+        0.5773502691896257
+      ],
+      "test_loss": [
+        0.1599793414888359,
+        0.001507231908237733
+      ]
+    },
+    {
+      "model_key": "tsr_ms",
+      "model": "TSR-MSNet",
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "num_params": 1299211,
+      "val_acc": [
+        0.9984984984984985,
+        0.00032508461103014326
+      ],
+      "val_macro_f1": [
+        0.9988434135885089,
+        0.0006830780435352975
+      ],
+      "test_acc": [
+        0.9789918184217472,
+        0.003985132982460119
+      ],
+      "test_macro_f1": [
+        0.9679436812022062,
+        0.0059524665462882785
+      ],
+      "test_weighted_f1": [
+        0.9790669431591154,
+        0.004004235675759829
+      ],
+      "best_epoch": [
+        26.666666666666668,
+        1.1547005383792515
+      ],
+      "test_loss": [
+        0.18008808939036608,
+        0.011713009598987701
+      ]
+    },
+    {
+      "model_key": "tsr_cbam",
+      "model": "TSR-CBAMNet",
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "num_params": 1261331,
+      "val_acc": [
+        0.9983108108108109,
+        0.00018768768768767652
+      ],
+      "val_macro_f1": [
+        0.9988101193979976,
+        0.000574654596652387
+      ],
+      "test_acc": [
+        0.9792029559250462,
+        0.0038758794767505883
+      ],
+      "test_macro_f1": [
+        0.9682782220270706,
+        0.0038033742313639597
+      ],
+      "test_weighted_f1": [
+        0.9793496116969312,
+        0.003912665402144629
+      ],
+      "best_epoch": [
+        25.333333333333332,
+        0.5773502691896257
+      ],
+      "test_loss": [
+        0.15622327163025018,
+        0.011106344066806842
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "model": "TSR-MSNet",
+      "baseline": "TSR-BaseCNN",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "acc_delta_pp": [
+        0.17418844022168978,
+        -0.704671417260494,
+        -0.5304829770387931
+      ],
+      "acc_delta_mean": [
+        -0.35365531802586575,
+        0.4653489851900347
+      ],
+      "f1_delta_pp": [
+        -0.039973719510211225,
+        -1.3749532341495896,
+        -1.5408654673053412
+      ],
+      "f1_delta_mean": [
+        -0.985264140321714,
+        0.8228378953573864
+      ],
+      "positive_seeds": 1
+    },
+    {
+      "model": "TSR-CBAMNet",
+      "baseline": "TSR-BaseCNN",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "acc_delta_pp": [
+        -0.6650831353919195,
+        -0.17418844022170088,
+        -0.15835312747426444
+      ],
+      "acc_delta_mean": [
+        -0.3325415676959616,
+        0.28809826442850417
+      ],
+      "f1_delta_pp": [
+        -1.1190716145709545,
+        -0.6498602374861995,
+        -1.086498321448659
+      ],
+      "f1_delta_mean": [
+        -0.951810057835271,
+        0.2620029109816056
+      ],
+      "positive_seeds": 0
+    }
+  ]
+}

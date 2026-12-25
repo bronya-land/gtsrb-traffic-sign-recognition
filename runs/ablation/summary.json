@@ -1,0 +1,548 @@
+{
+  "note": "CBAM 组件/位置消融。本汇总仅包含 seed=42，每个变体 n=1；单 seed 结果仅作初步比较，不估计随机种子导致的方差。同一 seed 下训练/验证清单一致；测试集固定为官方完整 12,630 张。验证集用于选 best checkpoint；seed 42 的 Base/完整 CBAM 来自首轮，其他 seed 来自 repeats；新增消融变体位于 runs/ablation/seed_<seed>/<model>。",
+  "runs": [
+    {
+      "seed": 42,
+      "model_key": "tsr_base",
+      "model": "TSR-BaseCNN",
+      "run_dir": "runs/tsr_base",
+      "num_params": 1250059,
+      "best_epoch": 27,
+      "stopped_early": false,
+      "epochs_trained": 30,
+      "train_seconds": 881.0400000000001,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9979354354354354,
+      "val_macro_f1": 0.9982346894145526,
+      "test_acc": 0.9814726840855107,
+      "test_macro_f1": 0.9751942167405738,
+      "test_weighted_f1": 0.9814702331508549,
+      "test_loss": 0.16170306071249718
+    },
+    {
+      "seed": 42,
+      "model_key": "tsr_cbam_channel",
+      "model": "TSR-CBAM-ChannelNet",
+      "run_dir": "runs/ablation/seed_42/tsr_cbam_channel",
+      "num_params": 1260939,
+      "best_epoch": 30,
+      "stopped_early": false,
+      "epochs_trained": 30,
+      "train_seconds": 930.7099999999999,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9977477477477478,
+      "val_macro_f1": 0.9984561037158816,
+      "test_acc": 0.9748218527315915,
+      "test_macro_f1": 0.96392488488232,
+      "test_weighted_f1": 0.9750516878326172,
+      "test_loss": 0.18331630898437515
+    },
+    {
+      "seed": 42,
+      "model_key": "tsr_cbam_spatial",
+      "model": "TSR-CBAM-SpatialNet",
+      "run_dir": "runs/ablation/seed_42/tsr_cbam_spatial",
+      "num_params": 1250451,
+      "best_epoch": 20,
+      "stopped_early": true,
+      "epochs_trained": 28,
+      "train_seconds": 867.4800000000001,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9990615615615616,
+      "val_macro_f1": 0.9992245025990543,
+      "test_acc": 0.9822644497228821,
+      "test_macro_f1": 0.9727982805103269,
+      "test_weighted_f1": 0.9825340870596333,
+      "test_loss": 0.1535433857264447
+    },
+    {
+      "seed": 42,
+      "model_key": "tsr_cbam",
+      "model": "TSR-CBAMNet",
+      "run_dir": "runs/tsr_cbam",
+      "num_params": 1261331,
+      "best_epoch": 25,
+      "stopped_early": false,
+      "epochs_trained": 30,
+      "train_seconds": 912.2299999999999,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9983108108108109,
+      "val_macro_f1": 0.9991327017571654,
+      "test_acc": 0.9748218527315915,
+      "test_macro_f1": 0.9640035005948643,
+      "test_weighted_f1": 0.9749381987896025,
+      "test_loss": 0.16885728905197184
+    },
+    {
+      "seed": 42,
+      "model_key": "tsr_cbam_stage34",
+      "model": "TSR-CBAM-Stage34Net",
+      "run_dir": "runs/ablation/seed_42/tsr_cbam_stage34",
+      "num_params": 1260495,
+      "best_epoch": 22,
+      "stopped_early": true,
+      "epochs_trained": 30,
+      "train_seconds": 841.2800000000003,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9981231231231231,
+      "val_macro_f1": 0.9986698344204868,
+      "test_acc": 0.9766429136975455,
+      "test_macro_f1": 0.9674009708677921,
+      "test_weighted_f1": 0.9766223621371707,
+      "test_loss": 0.1625208894317337
+    },
+    {
+      "seed": 42,
+      "model_key": "tsr_cbam_stage4",
+      "model": "TSR-CBAM-Stage4Net",
+      "run_dir": "runs/ablation/seed_42/tsr_cbam_stage4",
+      "num_params": 1258349,
+      "best_epoch": 27,
+      "stopped_early": false,
+      "epochs_trained": 30,
+      "train_seconds": 901.75,
+      "train_subset_per_class": 200,
+      "val_acc": 0.9983108108108109,
+      "val_macro_f1": 0.9991004346968939,
+      "test_acc": 0.9809976247030879,
+      "test_macro_f1": 0.9724192642569212,
+      "test_weighted_f1": 0.9809401510640887,
+      "test_loss": 0.15458901076683051
+    }
+  ],
+  "aggregates": [
+    {
+      "model_key": "tsr_base",
+      "model": "TSR-BaseCNN",
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "num_params": 1250059,
+      "val_acc": [
+        0.9979354354354354,
+        0.0
+      ],
+      "test_acc": [
+        0.9814726840855107,
+        0.0
+      ],
+      "test_macro_f1": [
+        0.9751942167405738,
+        0.0
+      ],
+      "test_weighted_f1": [
+        0.9814702331508549,
+        0.0
+      ],
+      "test_loss": [
+        0.16170306071249718,
+        0.0
+      ],
+      "best_epoch": [
+        27.0,
+        0.0
+      ],
+      "train_seconds": [
+        881.0400000000001,
+        0.0
+      ]
+    },
+    {
+      "model_key": "tsr_cbam_channel",
+      "model": "TSR-CBAM-ChannelNet",
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "num_params": 1260939,
+      "val_acc": [
+        0.9977477477477478,
+        0.0
+      ],
+      "test_acc": [
+        0.9748218527315915,
+        0.0
+      ],
+      "test_macro_f1": [
+        0.96392488488232,
+        0.0
+      ],
+      "test_weighted_f1": [
+        0.9750516878326172,
+        0.0
+      ],
+      "test_loss": [
+        0.18331630898437515,
+        0.0
+      ],
+      "best_epoch": [
+        30.0,
+        0.0
+      ],
+      "train_seconds": [
+        930.7099999999999,
+        0.0
+      ]
+    },
+    {
+      "model_key": "tsr_cbam_spatial",
+      "model": "TSR-CBAM-SpatialNet",
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "num_params": 1250451,
+      "val_acc": [
+        0.9990615615615616,
+        0.0
+      ],
+      "test_acc": [
+        0.9822644497228821,
+        0.0
+      ],
+      "test_macro_f1": [
+        0.9727982805103269,
+        0.0
+      ],
+      "test_weighted_f1": [
+        0.9825340870596333,
+        0.0
+      ],
+      "test_loss": [
+        0.1535433857264447,
+        0.0
+      ],
+      "best_epoch": [
+        20.0,
+        0.0
+      ],
+      "train_seconds": [
+        867.4800000000001,
+        0.0
+      ]
+    },
+    {
+      "model_key": "tsr_cbam",
+      "model": "TSR-CBAMNet",
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "num_params": 1261331,
+      "val_acc": [
+        0.9983108108108109,
+        0.0
+      ],
+      "test_acc": [
+        0.9748218527315915,
+        0.0
+      ],
+      "test_macro_f1": [
+        0.9640035005948643,
+        0.0
+      ],
+      "test_weighted_f1": [
+        0.9749381987896025,
+        0.0
+      ],
+      "test_loss": [
+        0.16885728905197184,
+        0.0
+      ],
+      "best_epoch": [
+        25.0,
+        0.0
+      ],
+      "train_seconds": [
+        912.2299999999999,
+        0.0
+      ]
+    },
+    {
+      "model_key": "tsr_cbam_stage34",
+      "model": "TSR-CBAM-Stage34Net",
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "num_params": 1260495,
+      "val_acc": [
+        0.9981231231231231,
+        0.0
+      ],
+      "test_acc": [
+        0.9766429136975455,
+        0.0
+      ],
+      "test_macro_f1": [
+        0.9674009708677921,
+        0.0
+      ],
+      "test_weighted_f1": [
+        0.9766223621371707,
+        0.0
+      ],
+      "test_loss": [
+        0.1625208894317337,
+        0.0
+      ],
+      "best_epoch": [
+        22.0,
+        0.0
+      ],
+      "train_seconds": [
+        841.2800000000003,
+        0.0
+      ]
+    },
+    {
+      "model_key": "tsr_cbam_stage4",
+      "model": "TSR-CBAM-Stage4Net",
+      "n": 1,
+      "seeds": [
+        42
+      ],
+      "num_params": 1258349,
+      "val_acc": [
+        0.9983108108108109,
+        0.0
+      ],
+      "test_acc": [
+        0.9809976247030879,
+        0.0
+      ],
+      "test_macro_f1": [
+        0.9724192642569212,
+        0.0
+      ],
+      "test_weighted_f1": [
+        0.9809401510640887,
+        0.0
+      ],
+      "test_loss": [
+        0.15458901076683051,
+        0.0
+      ],
+      "best_epoch": [
+        27.0,
+        0.0
+      ],
+      "train_seconds": [
+        901.75,
+        0.0
+      ]
+    }
+  ],
+  "pairs_vs_base": [
+    {
+      "model_key": "tsr_cbam_channel",
+      "model": "TSR-CBAM-ChannelNet",
+      "baseline": "TSR-BaseCNN",
+      "seeds": [
+        42
+      ],
+      "acc_delta_pp": [
+        -0.6650831353919195
+      ],
+      "acc_delta_mean": [
+        -0.6650831353919195,
+        0.0
+      ],
+      "f1_delta_pp": [
+        -1.126933185825385
+      ],
+      "f1_delta_mean": [
+        -1.126933185825385,
+        0.0
+      ],
+      "positive_seeds": 0
+    },
+    {
+      "model_key": "tsr_cbam_spatial",
+      "model": "TSR-CBAM-SpatialNet",
+      "baseline": "TSR-BaseCNN",
+      "seeds": [
+        42
+      ],
+      "acc_delta_pp": [
+        0.07917656373713777
+      ],
+      "acc_delta_mean": [
+        0.07917656373713777,
+        0.0
+      ],
+      "f1_delta_pp": [
+        -0.239593623024692
+      ],
+      "f1_delta_mean": [
+        -0.239593623024692,
+        0.0
+      ],
+      "positive_seeds": 1
+    },
+    {
+      "model_key": "tsr_cbam",
+      "model": "TSR-CBAMNet",
+      "baseline": "TSR-BaseCNN",
+      "seeds": [
+        42
+      ],
+      "acc_delta_pp": [
+        -0.6650831353919195
+      ],
+      "acc_delta_mean": [
+        -0.6650831353919195,
+        0.0
+      ],
+      "f1_delta_pp": [
+        -1.1190716145709545
+      ],
+      "f1_delta_mean": [
+        -1.1190716145709545,
+        0.0
+      ],
+      "positive_seeds": 0
+    },
+    {
+      "model_key": "tsr_cbam_stage34",
+      "model": "TSR-CBAM-Stage34Net",
+      "baseline": "TSR-BaseCNN",
+      "seeds": [
+        42
+      ],
+      "acc_delta_pp": [
+        -0.4829770387965171
+      ],
+      "acc_delta_mean": [
+        -0.4829770387965171,
+        0.0
+      ],
+      "f1_delta_pp": [
+        -0.779324587278174
+      ],
+      "f1_delta_mean": [
+        -0.779324587278174,
+        0.0
+      ],
+      "positive_seeds": 0
+    },
+    {
+      "model_key": "tsr_cbam_stage4",
+      "model": "TSR-CBAM-Stage4Net",
+      "baseline": "TSR-BaseCNN",
+      "seeds": [
+        42
+      ],
+      "acc_delta_pp": [
+        -0.047505938242276
+      ],
+      "acc_delta_mean": [
+        -0.047505938242276,
+        0.0
+      ],
+      "f1_delta_pp": [
+        -0.27749524836526707
+      ],
+      "f1_delta_mean": [
+        -0.27749524836526707,
+        0.0
+      ],
+      "positive_seeds": 0
+    }
+  ],
+  "pairs_vs_full_cbam": [
+    {
+      "model_key": "tsr_cbam_channel",
+      "model": "TSR-CBAM-ChannelNet",
+      "reference": "TSR-CBAMNet",
+      "seeds": [
+        42
+      ],
+      "acc_delta_pp": [
+        0.0
+      ],
+      "acc_delta_mean": [
+        0.0,
+        0.0
+      ],
+      "f1_delta_pp": [
+        -0.007861571254430544
+      ],
+      "f1_delta_mean": [
+        -0.007861571254430544,
+        0.0
+      ],
+      "positive_seeds": 0
+    },
+    {
+      "model_key": "tsr_cbam_spatial",
+      "model": "TSR-CBAM-SpatialNet",
+      "reference": "TSR-CBAMNet",
+      "seeds": [
+        42
+      ],
+      "acc_delta_pp": [
+        0.7442596991290573
+      ],
+      "acc_delta_mean": [
+        0.7442596991290573,
+        0.0
+      ],
+      "f1_delta_pp": [
+        0.8794779915462625
+      ],
+      "f1_delta_mean": [
+        0.8794779915462625,
+        0.0
+      ],
+      "positive_seeds": 1
+    },
+    {
+      "model_key": "tsr_cbam_stage34",
+      "model": "TSR-CBAM-Stage34Net",
+      "reference": "TSR-CBAMNet",
+      "seeds": [
+        42
+      ],
+      "acc_delta_pp": [
+        0.18210609659540244
+      ],
+      "acc_delta_mean": [
+        0.18210609659540244,
+        0.0
+      ],
+      "f1_delta_pp": [
+        0.3397470272927805
+      ],
+      "f1_delta_mean": [
+        0.3397470272927805,
+        0.0
+      ],
+      "positive_seeds": 1
+    },
+    {
+      "model_key": "tsr_cbam_stage4",
+      "model": "TSR-CBAM-Stage4Net",
+      "reference": "TSR-CBAMNet",
+      "seeds": [
+        42
+      ],
+      "acc_delta_pp": [
+        0.6175771971496435
+      ],
+      "acc_delta_mean": [
+        0.6175771971496435,
+        0.0
+      ],
+      "f1_delta_pp": [
+        0.8415763662056874
+      ],
+      "f1_delta_mean": [
+        0.8415763662056874,
+        0.0
+      ],
+      "positive_seeds": 1
+    }
+  ]
+}

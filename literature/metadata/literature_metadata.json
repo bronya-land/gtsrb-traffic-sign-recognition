@@ -1,0 +1,188 @@
+[
+  {
+    "doi": "10.1109/ijcnn.2011.6033589",
+    "title": "Traffic sign recognition with multi-scale Convolutional Networks",
+    "year": 2011,
+    "venue": "International Joint Conference on Neural Networks (IJCNN)",
+    "authors": [
+      "Pierre Sermanet",
+      "Yann LeCun"
+    ],
+    "volume": null,
+    "issue": null,
+    "first_page": "2809",
+    "last_page": "2813",
+    "cited_by": 935,
+    "abstract": "We apply Convolutional Networks (ConvNets) to the task of traffic sign classification as part of the GTSRB competition. ConvNets are biologically-inspired multi-stage architectures that automatically learn hierarchies of invariant features. While many popular vision approaches use hand-crafted features such as HOG or SIFT, ConvNets learn features at every level from data that are tuned to the task at hand. The traditional ConvNet architecture was modified by feeding 1ststage features in addition to 2ndstage features to the classifier. The system yielded the 2nd-best accuracy of 98.97% during phase I of the competition (the best entry obtained 98.98%), above the human performance of 98.81%, using 32×32 color input images. Experiments conducted after phase 1 produced a new record of 99.17% by increasing the network capacity, and by using greyscale images instead of color. Interestingly, random features still yielded competitive results (97.33%)."
+  },
+  {
+    "doi": "10.1016/j.neunet.2012.02.023",
+    "title": "Multi-column deep neural network for traffic sign classification",
+    "year": 2012,
+    "venue": "Neural Networks",
+    "authors": [
+      "Dan Claudiu Ciresan",
+      "Ueli Meier",
+      "Jonathan Masci",
+      "Jürgen Schmidhuber"
+    ],
+    "volume": "32",
+    "issue": null,
+    "first_page": "333",
+    "last_page": "338",
+    "cited_by": 1270,
+    "abstract": ""
+  },
+  {
+    "doi": "10.1109/access.2018.2873948",
+    "title": "MicronNet: A Highly Compact Deep Convolutional Neural Network Architecture for Real-Time Embedded Traffic Sign Classification",
+    "year": 2018,
+    "venue": "IEEE Access",
+    "authors": [
+      "Alexander M. Wong",
+      "Mohammad Javad Shafiee",
+      "Michael St. Jules"
+    ],
+    "volume": "6",
+    "issue": null,
+    "first_page": "59803",
+    "last_page": "59810",
+    "cited_by": 87,
+    "abstract": "Traffic sign recognition is a very important computer vision task for a number of real-world applications such as intelligent transportation surveillance and analysis. While deep neural networks have been demonstrated in recent years to provide the state-of-the-art performance traffic sign recognition, a key challenge for enabling the widespread deployment of deep neural networks for embedded traffic sign recognition is the high computational and memory requirements of such networks. As a consequence, there are significant benefits in investigating compact deep neural network architectures for traffic sign recognition that are better suited for embedded devices. In this paper, we introduce MicronNet, a highly compact deep convolutional neural network for real-time embedded traffic sign recognition designed based on macroarchitecture design principles (e.g., spectral macroarchitecture augmentation, parameter precision optimization, etc.) as well as numerical microarchitecture optimization strategies. The resulting overall architecture of MicronNet is thus designed with as few parameters and computations as possible while maintaining recognition performance, leading to optimized information density of the proposed network. The resulting MicronNet possesses a model size of just 1 MB and 5 10000 parameters ( 27× fewer parameters than state-of-the-art) while still achieving a human performance level top-1 accuracy of 98.9% on the German traffic sign recognition benchmark. Furthermore, the MicronNet requires just 10 million multiply-accumulate operations to perform inference, and has a time-to-compute of just 32.19 ms on a Cortex-A53 high efficiency processor. These experimental results show that the highly compact, optimized deep neural network architectures can be designed for real-time traffic sign recognition that are well-suited for embedded scenarios."
+  },
+  {
+    "doi": "10.1109/tits.2019.2913588",
+    "title": "Deep Learning for Large-Scale Traffic-Sign Detection and Recognition",
+    "year": 2019,
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "authors": [
+      "Domen Tabernik",
+      "Danijel Skočaj"
+    ],
+    "volume": "21",
+    "issue": "4",
+    "first_page": "1427",
+    "last_page": "1440",
+    "cited_by": 451,
+    "abstract": "Automatic detection and recognition of traffic signs plays a crucial role in management of the traffic-sign inventory. It provides an accurate and timely way to manage traffic-sign inventory with a minimal human effort. In the computer vision community, the recognition and detection of traffic signs are a well-researched problem. A vast majority of existing approaches perform well on traffic signs needed for advanced driver-assistance and autonomous systems. However, this represents a relatively small number of all traffic signs (around 50 categories out of several hundred) and performance on the remaining set of traffic signs, which are required to eliminate the manual labor in traffic-sign inventory management, remains an open question. In this paper, we address the issue of detecting and recognizing a large number of traffic-sign categories suitable for automating traffic-sign inventory management. We adopt a convolutional neural network (CNN) approach, the mask R-CNN, to address the full pipeline of detection and recognition with automatic end-to-end learning. We propose several improvements that are evaluated on the detection of traffic signs and result in an improved overall performance. This approach is applied to detection of 200 traffic-sign categories represented in our novel dataset. The results are reported on highly challenging traffic-sign categories that have not yet been considered in previous works. We provide comprehensive analysis of the deep learning method for the detection of traffic signs with a large intra-category appearance variation and show below 3% error rates with the proposed approach, which is sufficient for deployment in practical applications of the traffic-sign inventory management."
+  },
+  {
+    "doi": "10.3390/s21030686",
+    "title": "Learning Region-Based Attention Network for Traffic Sign Recognition",
+    "year": 2021,
+    "venue": "Sensors",
+    "authors": [
+      "Ke Zhou",
+      "Yufei Zhan",
+      "Dongmei Fu"
+    ],
+    "volume": "21",
+    "issue": "3",
+    "first_page": "686",
+    "last_page": null,
+    "cited_by": 47,
+    "abstract": "Traffic sign recognition in poor environments has always been a challenge in self-driving. Although a few works have achieved good results in the field of traffic sign recognition, there is currently a lack of traffic sign benchmarks containing many complex factors and a robust network. In this paper, we propose an ice environment traffic sign recognition benchmark (ITSRB) and detection benchmark (ITSDB), marked in the COCO2017 format. The benchmarks include 5806 images with 43,290 traffic sign instances with different climate, light, time, and occlusion conditions. Second, we tested the robustness of the Libra-RCNN and HRNetv2p on the ITSDB compared with Faster-RCNN. The Libra-RCNN performed well and proved that our ITSDB dataset did increase the challenge in this task. Third, we propose an attention network based on high-resolution traffic sign classification (PFANet), and conduct ablation research on the design parallel fusion attention module. Experiments show that our representation reached 93.57% accuracy in ITSRB, and performed as well as the newest and most effective networks in the German traffic sign recognition dataset (GTSRB)."
+  },
+  {
+    "doi": "10.1007/s11042-022-12163-0",
+    "title": "Traffic sign recognition based on deep learning",
+    "year": 2022,
+    "venue": "Multimedia Tools and Applications",
+    "authors": [
+      "Yanzhao Zhu",
+      "Wei Qi Yan"
+    ],
+    "volume": "81",
+    "issue": "13",
+    "first_page": "17779",
+    "last_page": "17791",
+    "cited_by": 280,
+    "abstract": "Intelligent Transportation System (ITS), including unmanned vehicles, has been gradually matured despite on road. How to eliminate the interference due to various environmental factors, carry out accurate and efficient traffic sign detection and recognition, is a key technical problem. However, traditional visual object recognition mainly relies on visual feature extraction, e.g., color and edge, which has limitations. Convolutional neural network (CNN) was designed for visual object recognition based on deep learning, which has successfully overcome the shortcomings of conventional object recognition. In this paper, we implement an experiment to evaluate the performance of the latest version of YOLOv5 based on our dataset for Traffic Sign Recognition (TSR), which unfolds how the model for visual object recognition in deep learning is suitable for TSR through a comprehensive comparison with SSD (i.e., single shot multibox detector) as the objective of this paper. The experiments in this project utilize our own dataset. Pertaining to the experimental results, YOLOv5 achieves 97.70% in terms of mAP@0.5 for all classes, SSD obtains 90.14% mAP in the same term. Meanwhile, regarding recognition speed, YOLOv5 also outperforms SSD."
+  },
+  {
+    "doi": "10.1109/iccke60553.2023.10326288",
+    "title": "Traffic Sign Recognition Using Local Vision Transformer",
+    "year": 2023,
+    "venue": "International Conference on Computer and Knowledge Engineering",
+    "authors": [
+      "Ali Farzipour",
+      "Omid Nejati Manzari",
+      "Shahriar B. Shokouhi"
+    ],
+    "volume": null,
+    "issue": null,
+    "first_page": "191",
+    "last_page": "196",
+    "cited_by": 25,
+    "abstract": "Recognition of traffic signs is a crucial aspect of self-driving cars and driver assistance systems, and machine vision tasks such as traffic sign recognition have gained significant attention. CNNs have been frequently used in machine vision, but introducing vision transformers has provided an alternative approach to global feature learning. This paper proposes a new novel model that blends the advantages of both convolutional and transformer-based networks for traffic sign recognition. The proposed model includes convolutional blocks for capturing local correlations and transformer-based blocks for learning global dependencies. Additionally, a locality module is incorporated to enhance local perception. The performance of the suggested model is evaluated on the Persian Traffic Sign Dataset and German Traffic Sign Recognition Benchmark and compared with SOTA convolutional and transformer-based models. The experimental evaluations demonstrate that the hybrid network with the locality module outperforms pure transformer-based models and some of the best convolutional networks in accuracy. Specifically, our proposed final model reached 99.66% accuracy in the German traffic sign recognition benchmark and 99.8% in the Persian traffic sign dataset, higher than the best convolutional models. Moreover, it outperforms existing CNNs and ViTs while maintaining fast inference speed. Consequently, the proposed model proves to be significantly faster and more suitable for real-world applications."
+  },
+  {
+    "doi": "10.3390/electronics12081802",
+    "title": "A Lightweight Convolutional Neural Network (CNN) Architecture for Traffic Sign Recognition in Urban Road Networks",
+    "year": 2023,
+    "venue": "Electronics",
+    "authors": [
+      "Muneeb Ahmed Khan",
+      "Heemin Park",
+      "Jinseok Chae"
+    ],
+    "volume": "12",
+    "issue": "8",
+    "first_page": "1802",
+    "last_page": null,
+    "cited_by": 79,
+    "abstract": "Recognizing and classifying traffic signs is a challenging task that can significantly improve road safety. Deep neural networks have achieved impressive results in various applications, including object identification and automatic recognition of traffic signs. These deep neural network-based traffic sign recognition systems may have limitations in practical applications due to their computational requirements and resource consumption. To address this issue, this paper presents a lightweight neural network for traffic sign recognition that achieves high accuracy and precision with fewer trainable parameters. The proposed model is trained on the German Traffic Sign Recognition Benchmark (GTSRB) and Belgium Traffic Sign (BelgiumTS) datasets. Experimental results demonstrate that the proposed model has achieved 98.41% and 92.06% accuracy on GTSRB and BelgiumTS datasets, respectively, outperforming several state-of-the-art models such as GoogleNet, AlexNet, VGG16, VGG19, MobileNetv2, and ResNetv2. Furthermore, the proposed model outperformed these methods by margins ranging from 0.1 to 4.20 percentage point on the GTSRB dataset and by margins ranging from 9.33 to 33.18 percentage point on the BelgiumTS dataset."
+  },
+  {
+    "doi": "10.1109/access.2019.2913882",
+    "title": "MR-CNN: A Multi-Scale Region-Based Convolutional Neural Network for Small Traffic Sign Recognition",
+    "year": 2019,
+    "venue": "IEEE Access",
+    "authors": [
+      "Zhigang Liu",
+      "Juan Du",
+      "Feng Tian",
+      "Jiazheng Wen"
+    ],
+    "volume": "7",
+    "issue": null,
+    "first_page": "57120",
+    "last_page": "57128",
+    "cited_by": 109,
+    "abstract": "Small traffic sign recognition is a challenging problem in computer vision, and its accuracy is important to the safety of intelligent transportation systems (ITS). In this paper, we propose the multi-scale region-based convolutional neural network (MR-CNN). At the detection stage, MR-CNN uses a multi-scale deconvolution operation to up-sample the features of the deeper convolution layers and concatenates them to those of the shallow layer to construct the fused feature map. The fused feature map has the ability to generate fewer region proposals and achieve higher recall values. At the classification stage, we leverage the multi-scale contextual regions to exploit the information surrounding a given object proposal and construct the fused feature for the fully connected layers. The fused feature map inside the region proposal network (RPN) focuses primarily on improving the image resolution and semantic information for small traffic sign detection, while outside the RPN, the fused feature enhances the feature representation by leveraging the contextual information. Finally, we evaluated MR-CNN on the largest dataset, Tsinghua-Tencent 100K, which is suitable for our problem and more challenging than the GTSDB and GTSRB datasets. The final experimental results indicate that the MR-CNN is superior at detecting small traffic signs, and that it achieves the state-of-the-art performance compared with other methods."
+  },
+  {
+    "doi": "10.1007/s44244-025-00024-2",
+    "title": "E-MobileViT: a lightweight model for traffic sign recognition",
+    "year": 2025,
+    "venue": "Industrial Artificial Intelligence",
+    "authors": [
+      "Shiqi Song",
+      "Xinfeng Ye",
+      "Sathiamoorthy Manoharan"
+    ],
+    "volume": "3",
+    "issue": "1",
+    "first_page": "3",
+    "last_page": null,
+    "cited_by": 23,
+    "abstract": "Traffic sign recognition is crucial for intelligent transportation and autonomous driving, ensuring road safety and efficient traffic management. This paper proposes a lightweight enhanced MobileViT model (E-MobileViT). It is based on the MobileViT model, combining the advantages of CNN and Transformer. We integrate Efficient Local Attention (ELA) and Convolutional Block Attention Module (CBAM) mechanisms in the model to improve feature extraction. The proposed model improves the feature fusion structure and significantly reduces the number of model parameters. We evaluated the model on the German Traffic Sign Recognition Benchmark (GTSRB), Belgian Traffic Signs Database (BTSD), and China Traffic Signs Database (TSRD) datasets and its accuracy reaches 99.61%, 99.26% and 97.34%, respectively, which outperforms traditional and advanced models. We confirmed the key role of ELA and CBAM mechanisms through ablation experiments. With fewer parameters than mainstream models, our E-MobileViT model is suitable for resource-constrained environments such as mobile devices, providing a balanced solution for traffic sign recognition tasks."
+  },
+  {
+    "doi": "10.1109/access.2024.3459708",
+    "title": "A Comprehensive Survey and Analysis of Traffic Sign Recognition Systems With Hardware Implementation",
+    "year": 2024,
+    "venue": "IEEE Access",
+    "authors": [
+      "Nesrine Triki",
+      "Mohamed Karray",
+      "Mohamed Ksantini"
+    ],
+    "volume": "12",
+    "issue": null,
+    "first_page": "144069",
+    "last_page": "144081",
+    "cited_by": 25,
+    "abstract": "The continuous evolution of autonomous vehicles technologies has significantly elevated the capabilities of intelligent transportation and road safety. Among these advancements, driving automation systems have played a vital role within vehicles, encompassing a diversity of functionality extending from systems assisting the driver called Advanced Driver Assistance Systems to Automated Driving Systems offering full control over various driving functions. Among these systems, Traffic Sign Recognition (TSR) system plays a significant role in terms of functionality and development. This survey focuses on the development of TSR systems including both detection and classification methods considering diverse techniques based on color, shape, machine learning and deep learning algorithms and offers insights into the various approaches. Hence a comparative synthesis is established to discuss thorough of them along. Furthermore, this paper presents a comprehensive study for TSR systems using two hardware platforms: Raspberry Pi and Nano Jetson to analyze their performances and provide insights into the most suitable hardware architectures for deploying efficient and reliable TSR systems. This paper concludes by advocating for a synergistic combination of the two best methods of detection and classification of road signs in terms of accuracy and processing time to build a new real time TSR methodology that effectively address this challenge and ultimately improve TSR performance implemented on the best target."
+  }
+]

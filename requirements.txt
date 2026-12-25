@@ -1,0 +1,11 @@
+# Core PyTorch stack (install a CUDA-matched build separately on a GPU machine
+# if you do not want pip's default build: https://pytorch.org/get-started/locally/)
+torch>=2.0
+torchvision>=0.15
+
+# Data, training progress, evaluation plots and dataset download helper
+numpy>=1.23,<2.0
+Pillow>=9.5
+tqdm>=4.64
+matplotlib>=3.6
+requests>=2.28

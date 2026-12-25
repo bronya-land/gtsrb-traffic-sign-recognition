@@ -1,0 +1,81 @@
+{
+  "model": "TSR-CBAMNet",
+  "seed": 42,
+  "num_params": 1261331,
+  "best_epoch": 25,
+  "selection_metric": "accuracy",
+  "best_val_score": 0.9983108108108109,
+  "stopped_early": false,
+  "config": {
+    "model": "tsr_cbam",
+    "data_root": "D:\\intelligence_system\\ClassDesign1\\data\\raw",
+    "train_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\train.csv",
+    "val_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\val.csv",
+    "test_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\test.csv",
+    "num_classes": 43,
+    "img_size": 64,
+    "epochs": 30,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "optimizer": "adamw",
+    "scheduler": "cosine",
+    "label_smoothing": 0.1,
+    "dropout": 0.3,
+    "hidden_dim": 256,
+    "cbam_reduction": 16,
+    "widths": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "seed": 42,
+    "num_workers": 0,
+    "device": "cuda",
+    "amp": true,
+    "deterministic": false,
+    "early_stop_patience": 8,
+    "selection_metric": "accuracy",
+    "train_subset_per_class": 200,
+    "val_subset_per_class": 0,
+    "skip_test": false,
+    "save_confusion_png": true,
+    "output_dir": "runs\\tsr_cbam"
+  },
+  "best_val": {
+    "loss": 0.0800490737990574,
+    "accuracy": 0.9983108108108109,
+    "macro_precision": 0.9990308296440986,
+    "macro_recall": 0.9992414742500242,
+    "macro_f1": 0.9991327017571654,
+    "weighted_precision": 0.9983264715977835,
+    "weighted_recall": 0.9983108108108109,
+    "weighted_f1": 0.9983124596545239,
+    "num_samples": 5328
+  },
+  "test": {
+    "loss": 0.16885728905197184,
+    "accuracy": 0.9748218527315915,
+    "macro_precision": 0.95801135129323,
+    "macro_recall": 0.9741606101178902,
+    "macro_f1": 0.9640035005948643,
+    "weighted_precision": 0.9766866824020646,
+    "weighted_recall": 0.9748218527315915,
+    "weighted_f1": 0.9749381987896025,
+    "num_samples": 12630
+  },
+  "val_outputs": {
+    "metrics": "runs\\tsr_cbam\\val_metrics.json",
+    "report": "runs\\tsr_cbam\\val_report.csv",
+    "confusion_matrix": "runs\\tsr_cbam\\val_confusion_matrix.csv",
+    "confusion_matrix_png": "runs\\tsr_cbam\\val_confusion_matrix.png"
+  },
+  "test_outputs": {
+    "metrics": "runs\\tsr_cbam\\test_metrics.json",
+    "report": "runs\\tsr_cbam\\test_report.csv",
+    "confusion_matrix": "runs\\tsr_cbam\\test_confusion_matrix.csv",
+    "confusion_matrix_png": "runs\\tsr_cbam\\test_confusion_matrix.png"
+  },
+  "best_checkpoint": "runs\\tsr_cbam\\best.pt"
+}

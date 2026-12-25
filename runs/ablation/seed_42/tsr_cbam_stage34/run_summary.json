@@ -1,0 +1,81 @@
+{
+  "model": "TSR-CBAM-Stage34Net",
+  "seed": 42,
+  "num_params": 1260495,
+  "best_epoch": 22,
+  "selection_metric": "accuracy",
+  "best_val_score": 0.9981231231231231,
+  "stopped_early": true,
+  "config": {
+    "model": "tsr_cbam_stage34",
+    "data_root": "D:\\intelligence_system\\ClassDesign1\\data\\raw",
+    "train_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\train.csv",
+    "val_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\val.csv",
+    "test_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\test.csv",
+    "num_classes": 43,
+    "img_size": 64,
+    "epochs": 30,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "optimizer": "adamw",
+    "scheduler": "cosine",
+    "label_smoothing": 0.1,
+    "dropout": 0.3,
+    "hidden_dim": 256,
+    "cbam_reduction": 16,
+    "widths": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "seed": 42,
+    "num_workers": 0,
+    "device": "cuda",
+    "amp": true,
+    "deterministic": false,
+    "early_stop_patience": 8,
+    "selection_metric": "accuracy",
+    "train_subset_per_class": 200,
+    "val_subset_per_class": 0,
+    "skip_test": false,
+    "save_confusion_png": true,
+    "output_dir": "runs\\ablation\\seed_42\\tsr_cbam_stage34"
+  },
+  "best_val": {
+    "loss": 0.07785197195258585,
+    "accuracy": 0.9981231231231231,
+    "macro_precision": 0.9984710967520434,
+    "macro_recall": 0.9988808559012047,
+    "macro_f1": 0.9986698344204868,
+    "weighted_precision": 0.9981293347081319,
+    "weighted_recall": 0.9981231231231231,
+    "weighted_f1": 0.9981230769049984,
+    "num_samples": 5328
+  },
+  "test": {
+    "loss": 0.1625208894317337,
+    "accuracy": 0.9766429136975455,
+    "macro_precision": 0.9627524912735443,
+    "macro_recall": 0.9750468552250655,
+    "macro_f1": 0.9674009708677921,
+    "weighted_precision": 0.9778381197713163,
+    "weighted_recall": 0.9766429136975455,
+    "weighted_f1": 0.9766223621371707,
+    "num_samples": 12630
+  },
+  "val_outputs": {
+    "metrics": "runs\\ablation\\seed_42\\tsr_cbam_stage34\\val_metrics.json",
+    "report": "runs\\ablation\\seed_42\\tsr_cbam_stage34\\val_report.csv",
+    "confusion_matrix": "runs\\ablation\\seed_42\\tsr_cbam_stage34\\val_confusion_matrix.csv",
+    "confusion_matrix_png": "runs\\ablation\\seed_42\\tsr_cbam_stage34\\val_confusion_matrix.png"
+  },
+  "test_outputs": {
+    "metrics": "runs\\ablation\\seed_42\\tsr_cbam_stage34\\test_metrics.json",
+    "report": "runs\\ablation\\seed_42\\tsr_cbam_stage34\\test_report.csv",
+    "confusion_matrix": "runs\\ablation\\seed_42\\tsr_cbam_stage34\\test_confusion_matrix.csv",
+    "confusion_matrix_png": "runs\\ablation\\seed_42\\tsr_cbam_stage34\\test_confusion_matrix.png"
+  },
+  "best_checkpoint": "runs\\ablation\\seed_42\\tsr_cbam_stage34\\best.pt"
+}

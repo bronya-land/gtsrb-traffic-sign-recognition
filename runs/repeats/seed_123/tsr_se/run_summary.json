@@ -1,0 +1,81 @@
+{
+  "model": "TSR-SENet",
+  "seed": 123,
+  "num_params": 1260939,
+  "best_epoch": 28,
+  "selection_metric": "accuracy",
+  "best_val_score": 0.9977477477477478,
+  "stopped_early": false,
+  "config": {
+    "model": "tsr_se",
+    "data_root": "D:\\intelligence_system\\ClassDesign1\\data\\raw",
+    "train_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\train.csv",
+    "val_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\val.csv",
+    "test_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\test.csv",
+    "num_classes": 43,
+    "img_size": 64,
+    "epochs": 30,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "optimizer": "adamw",
+    "scheduler": "cosine",
+    "label_smoothing": 0.1,
+    "dropout": 0.3,
+    "hidden_dim": 256,
+    "cbam_reduction": 16,
+    "widths": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "seed": 123,
+    "num_workers": 0,
+    "device": "cuda",
+    "amp": true,
+    "deterministic": false,
+    "early_stop_patience": 8,
+    "selection_metric": "accuracy",
+    "train_subset_per_class": 200,
+    "val_subset_per_class": 0,
+    "skip_test": false,
+    "save_confusion_png": true,
+    "output_dir": "runs\\repeats\\seed_123\\tsr_se"
+  },
+  "best_val": {
+    "loss": 0.08431304226050505,
+    "accuracy": 0.9977477477477478,
+    "macro_precision": 0.9971061690160348,
+    "macro_recall": 0.9984988730046869,
+    "macro_f1": 0.99778160497418,
+    "weighted_precision": 0.9977786355542323,
+    "weighted_recall": 0.9977477477477478,
+    "weighted_f1": 0.9977518405469038,
+    "num_samples": 5328
+  },
+  "test": {
+    "loss": 0.1615846901188176,
+    "accuracy": 0.9840855106888361,
+    "macro_precision": 0.9765011012506745,
+    "macro_recall": 0.9834997673935996,
+    "macro_f1": 0.9797461063652547,
+    "weighted_precision": 0.9844154016639632,
+    "weighted_recall": 0.9840855106888361,
+    "weighted_f1": 0.9840852399339834,
+    "num_samples": 12630
+  },
+  "val_outputs": {
+    "metrics": "runs\\repeats\\seed_123\\tsr_se\\val_metrics.json",
+    "report": "runs\\repeats\\seed_123\\tsr_se\\val_report.csv",
+    "confusion_matrix": "runs\\repeats\\seed_123\\tsr_se\\val_confusion_matrix.csv",
+    "confusion_matrix_png": "runs\\repeats\\seed_123\\tsr_se\\val_confusion_matrix.png"
+  },
+  "test_outputs": {
+    "metrics": "runs\\repeats\\seed_123\\tsr_se\\test_metrics.json",
+    "report": "runs\\repeats\\seed_123\\tsr_se\\test_report.csv",
+    "confusion_matrix": "runs\\repeats\\seed_123\\tsr_se\\test_confusion_matrix.csv",
+    "confusion_matrix_png": "runs\\repeats\\seed_123\\tsr_se\\test_confusion_matrix.png"
+  },
+  "best_checkpoint": "runs\\repeats\\seed_123\\tsr_se\\best.pt"
+}

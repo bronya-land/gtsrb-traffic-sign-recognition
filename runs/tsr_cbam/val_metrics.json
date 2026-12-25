@@ -1,0 +1,357 @@
+{
+  "loss": 0.0800490737990574,
+  "accuracy": 0.9983108108108109,
+  "macro_precision": 0.9990308296440986,
+  "macro_recall": 0.9992414742500242,
+  "macro_f1": 0.9991327017571654,
+  "weighted_precision": 0.9983264715977835,
+  "weighted_recall": 0.9983108108108109,
+  "weighted_f1": 0.9983124596545239,
+  "num_samples": 5328,
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "class_00",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 30
+    },
+    {
+      "class_id": 1,
+      "class_name": "class_01",
+      "precision": 0.9835526315789473,
+      "recall": 0.9966666666666667,
+      "f1": 0.990066225165563,
+      "support": 300
+    },
+    {
+      "class_id": 2,
+      "class_name": "class_02",
+      "precision": 1.0,
+      "recall": 0.9866666666666667,
+      "f1": 0.9932885906040269,
+      "support": 300
+    },
+    {
+      "class_id": 3,
+      "class_name": "class_03",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 192
+    },
+    {
+      "class_id": 4,
+      "class_name": "class_04",
+      "precision": 0.9924242424242424,
+      "recall": 0.9924242424242424,
+      "f1": 0.9924242424242424,
+      "support": 264
+    },
+    {
+      "class_id": 5,
+      "class_name": "class_05",
+      "precision": 0.9960474308300395,
+      "recall": 1.0,
+      "f1": 0.998019801980198,
+      "support": 252
+    },
+    {
+      "class_id": 6,
+      "class_name": "class_06",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 60
+    },
+    {
+      "class_id": 7,
+      "class_name": "class_07",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 192
+    },
+    {
+      "class_id": 8,
+      "class_name": "class_08",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 192
+    },
+    {
+      "class_id": 9,
+      "class_name": "class_09",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 198
+    },
+    {
+      "class_id": 10,
+      "class_name": "class_10",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 270
+    },
+    {
+      "class_id": 11,
+      "class_name": "class_11",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 180
+    },
+    {
+      "class_id": 12,
+      "class_name": "class_12",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 282
+    },
+    {
+      "class_id": 13,
+      "class_name": "class_13",
+      "precision": 1.0,
+      "recall": 0.9965277777777778,
+      "f1": 0.9982608695652174,
+      "support": 288
+    },
+    {
+      "class_id": 14,
+      "class_name": "class_14",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 108
+    },
+    {
+      "class_id": 15,
+      "class_name": "class_15",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 84
+    },
+    {
+      "class_id": 16,
+      "class_name": "class_16",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 60
+    },
+    {
+      "class_id": 17,
+      "class_name": "class_17",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 150
+    },
+    {
+      "class_id": 18,
+      "class_name": "class_18",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 162
+    },
+    {
+      "class_id": 19,
+      "class_name": "class_19",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 30
+    },
+    {
+      "class_id": 20,
+      "class_name": "class_20",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 48
+    },
+    {
+      "class_id": 21,
+      "class_name": "class_21",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 48
+    },
+    {
+      "class_id": 22,
+      "class_name": "class_22",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 54
+    },
+    {
+      "class_id": 23,
+      "class_name": "class_23",
+      "precision": 0.9863013698630136,
+      "recall": 1.0,
+      "f1": 0.993103448275862,
+      "support": 72
+    },
+    {
+      "class_id": 24,
+      "class_name": "class_24",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 36
+    },
+    {
+      "class_id": 25,
+      "class_name": "class_25",
+      "precision": 1.0,
+      "recall": 0.9950980392156863,
+      "f1": 0.9975429975429976,
+      "support": 204
+    },
+    {
+      "class_id": 26,
+      "class_name": "class_26",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 84
+    },
+    {
+      "class_id": 27,
+      "class_name": "class_27",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 36
+    },
+    {
+      "class_id": 28,
+      "class_name": "class_28",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 72
+    },
+    {
+      "class_id": 29,
+      "class_name": "class_29",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 36
+    },
+    {
+      "class_id": 30,
+      "class_name": "class_30",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 60
+    },
+    {
+      "class_id": 31,
+      "class_name": "class_31",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 108
+    },
+    {
+      "class_id": 32,
+      "class_name": "class_32",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 36
+    },
+    {
+      "class_id": 33,
+      "class_name": "class_33",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 96
+    },
+    {
+      "class_id": 34,
+      "class_name": "class_34",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 60
+    },
+    {
+      "class_id": 35,
+      "class_name": "class_35",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 162
+    },
+    {
+      "class_id": 36,
+      "class_name": "class_36",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 54
+    },
+    {
+      "class_id": 37,
+      "class_name": "class_37",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 30
+    },
+    {
+      "class_id": 38,
+      "class_name": "class_38",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 276
+    },
+    {
+      "class_id": 39,
+      "class_name": "class_39",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 42
+    },
+    {
+      "class_id": 40,
+      "class_name": "class_40",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 48
+    },
+    {
+      "class_id": 41,
+      "class_name": "class_41",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 36
+    },
+    {
+      "class_id": 42,
+      "class_name": "class_42",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 36
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "note": "对同一 seed、同一测试集中的成对预测做双侧精确 McNemar 检验。a=参照模型正确而消融模型错误，b=参照模型错误而消融模型正确。模型/测试集完全固定，差异只来自模型结构与随机种子。",
+  "num_samples": 12630,
+  "metrics": [
+    {
+      "seed": 42,
+      "model_key": "tsr_base",
+      "accuracy": 0.9815518606492478,
+      "macro_f1": 0.9752971304846896,
+      "correct": 12397,
+      "num_samples": 12630
+    },
+    {
+      "seed": 42,
+      "model_key": "tsr_cbam",
+      "accuracy": 0.9748218527315915,
+      "macro_f1": 0.9640035005948643,
+      "correct": 12312,
+      "num_samples": 12630
+    },
+    {
+      "seed": 42,
+      "model_key": "tsr_cbam_channel",
+      "accuracy": 0.9748218527315915,
+      "macro_f1": 0.96392488488232,
+      "correct": 12312,
+      "num_samples": 12630
+    },
+    {
+      "seed": 42,
+      "model_key": "tsr_cbam_spatial",
+      "accuracy": 0.9822644497228821,
+      "macro_f1": 0.9727982805103269,
+      "correct": 12406,
+      "num_samples": 12630
+    },
+    {
+      "seed": 42,
+      "model_key": "tsr_cbam_stage34",
+      "accuracy": 0.9766429136975455,
+      "macro_f1": 0.9674009708677921,
+      "correct": 12335,
+      "num_samples": 12630
+    },
+    {
+      "seed": 42,
+      "model_key": "tsr_cbam_stage4",
+      "accuracy": 0.9809976247030879,
+      "macro_f1": 0.9724192642569212,
+      "correct": 12390,
+      "num_samples": 12630
+    }
+  ],
+  "pairs": [
+    {
+      "seed": 42,
+      "reference": "tsr_base",
+      "model": "tsr_cbam_channel",
+      "reference_correct": 12397,
+      "model_correct": 12312,
+      "discordant_reference_only": 193,
+      "discordant_model_only": 108,
+      "accuracy_delta_pp": -0.6730007917656322,
+      "mcnemar_chi2": 23.441860465116278,
+      "mcnemar_exact_p": 1.1011501991449045e-06
+    },
+    {
+      "seed": 42,
+      "reference": "tsr_cbam",
+      "model": "tsr_cbam_channel",
+      "reference_correct": 12312,
+      "model_correct": 12312,
+      "discordant_reference_only": 144,
+      "discordant_model_only": 144,
+      "accuracy_delta_pp": 0.0,
+      "mcnemar_chi2": 0.003472222222222222,
+      "mcnemar_exact_p": 1.0
+    },
+    {
+      "seed": 42,
+      "reference": "tsr_base",
+      "model": "tsr_cbam_spatial",
+      "reference_correct": 12397,
+      "model_correct": 12406,
+      "discordant_reference_only": 123,
+      "discordant_model_only": 132,
+      "accuracy_delta_pp": 0.0712589073634251,
+      "mcnemar_chi2": 0.25098039215686274,
+      "mcnemar_exact_p": 0.6164725642490372
+    },
+    {
+      "seed": 42,
+      "reference": "tsr_cbam",
+      "model": "tsr_cbam_spatial",
+      "reference_correct": 12312,
+      "model_correct": 12406,
+      "discordant_reference_only": 73,
+      "discordant_model_only": 167,
+      "accuracy_delta_pp": 0.7442596991290573,
+      "mcnemar_chi2": 36.0375,
+      "mcnemar_exact_p": 1.198460405377722e-09
+    },
+    {
+      "seed": 42,
+      "reference": "tsr_base",
+      "model": "tsr_cbam_stage34",
+      "reference_correct": 12397,
+      "model_correct": 12335,
+      "discordant_reference_only": 176,
+      "discordant_model_only": 114,
+      "accuracy_delta_pp": -0.49089469517022977,
+      "mcnemar_chi2": 12.831034482758621,
+      "mcnemar_exact_p": 0.00032511574012989244
+    },
+    {
+      "seed": 42,
+      "reference": "tsr_cbam",
+      "model": "tsr_cbam_stage34",
+      "reference_correct": 12312,
+      "model_correct": 12335,
+      "discordant_reference_only": 128,
+      "discordant_model_only": 151,
+      "accuracy_delta_pp": 0.18210609659540244,
+      "mcnemar_chi2": 1.7347670250896057,
+      "mcnemar_exact_p": 0.1877067454980807
+    },
+    {
+      "seed": 42,
+      "reference": "tsr_base",
+      "model": "tsr_cbam_stage4",
+      "reference_correct": 12397,
+      "model_correct": 12390,
+      "discordant_reference_only": 124,
+      "discordant_model_only": 117,
+      "accuracy_delta_pp": -0.05542359461598867,
+      "mcnemar_chi2": 0.14937759336099585,
+      "mcnemar_exact_p": 0.6992156357596085
+    },
+    {
+      "seed": 42,
+      "reference": "tsr_cbam",
+      "model": "tsr_cbam_stage4",
+      "reference_correct": 12312,
+      "model_correct": 12390,
+      "discordant_reference_only": 116,
+      "discordant_model_only": 194,
+      "accuracy_delta_pp": 0.6175771971496435,
+      "mcnemar_chi2": 19.125806451612902,
+      "mcnemar_exact_p": 1.107189922700156e-05
+    }
+  ]
+}

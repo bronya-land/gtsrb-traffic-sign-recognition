@@ -1,0 +1,81 @@
+{
+  "model": "TSR-CBAM-SpatialNet",
+  "seed": 42,
+  "num_params": 1250451,
+  "best_epoch": 20,
+  "selection_metric": "accuracy",
+  "best_val_score": 0.9990615615615616,
+  "stopped_early": true,
+  "config": {
+    "model": "tsr_cbam_spatial",
+    "data_root": "D:\\intelligence_system\\ClassDesign1\\data\\raw",
+    "train_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\train.csv",
+    "val_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\val.csv",
+    "test_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\test.csv",
+    "num_classes": 43,
+    "img_size": 64,
+    "epochs": 30,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "optimizer": "adamw",
+    "scheduler": "cosine",
+    "label_smoothing": 0.1,
+    "dropout": 0.3,
+    "hidden_dim": 256,
+    "cbam_reduction": 16,
+    "widths": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "seed": 42,
+    "num_workers": 0,
+    "device": "cuda",
+    "amp": true,
+    "deterministic": false,
+    "early_stop_patience": 8,
+    "selection_metric": "accuracy",
+    "train_subset_per_class": 200,
+    "val_subset_per_class": 0,
+    "skip_test": false,
+    "save_confusion_png": true,
+    "output_dir": "runs\\ablation\\seed_42\\tsr_cbam_spatial"
+  },
+  "best_val": {
+    "loss": 0.07964326204122366,
+    "accuracy": 0.9990615615615616,
+    "macro_precision": 0.9989721122265282,
+    "macro_recall": 0.9994880219529672,
+    "macro_f1": 0.9992245025990543,
+    "weighted_precision": 0.9990688796623359,
+    "weighted_recall": 0.9990615615615616,
+    "weighted_f1": 0.9990614932389439,
+    "num_samples": 5328
+  },
+  "test": {
+    "loss": 0.1535433857264447,
+    "accuracy": 0.9822644497228821,
+    "macro_precision": 0.9662833308931452,
+    "macro_recall": 0.9819222286906816,
+    "macro_f1": 0.9727982805103269,
+    "weighted_precision": 0.9838435717412917,
+    "weighted_recall": 0.9822644497228821,
+    "weighted_f1": 0.9825340870596333,
+    "num_samples": 12630
+  },
+  "val_outputs": {
+    "metrics": "runs\\ablation\\seed_42\\tsr_cbam_spatial\\val_metrics.json",
+    "report": "runs\\ablation\\seed_42\\tsr_cbam_spatial\\val_report.csv",
+    "confusion_matrix": "runs\\ablation\\seed_42\\tsr_cbam_spatial\\val_confusion_matrix.csv",
+    "confusion_matrix_png": "runs\\ablation\\seed_42\\tsr_cbam_spatial\\val_confusion_matrix.png"
+  },
+  "test_outputs": {
+    "metrics": "runs\\ablation\\seed_42\\tsr_cbam_spatial\\test_metrics.json",
+    "report": "runs\\ablation\\seed_42\\tsr_cbam_spatial\\test_report.csv",
+    "confusion_matrix": "runs\\ablation\\seed_42\\tsr_cbam_spatial\\test_confusion_matrix.csv",
+    "confusion_matrix_png": "runs\\ablation\\seed_42\\tsr_cbam_spatial\\test_confusion_matrix.png"
+  },
+  "best_checkpoint": "runs\\ablation\\seed_42\\tsr_cbam_spatial\\best.pt"
+}

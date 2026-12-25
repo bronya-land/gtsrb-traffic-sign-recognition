@@ -1,0 +1,357 @@
+{
+  "loss": 0.18331630898437515,
+  "accuracy": 0.9748218527315915,
+  "macro_precision": 0.9557474040263513,
+  "macro_recall": 0.9744760299338155,
+  "macro_f1": 0.96392488488232,
+  "weighted_precision": 0.9763073037065688,
+  "weighted_recall": 0.9748218527315915,
+  "weighted_f1": 0.9750516878326172,
+  "num_samples": 12630,
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "class_00",
+      "precision": 1.0,
+      "recall": 0.9833333333333333,
+      "f1": 0.9915966386554621,
+      "support": 60
+    },
+    {
+      "class_id": 1,
+      "class_name": "class_01",
+      "precision": 0.9673469387755103,
+      "recall": 0.9875,
+      "f1": 0.9773195876288661,
+      "support": 720
+    },
+    {
+      "class_id": 2,
+      "class_name": "class_02",
+      "precision": 0.9841269841269841,
+      "recall": 0.992,
+      "f1": 0.9880478087649401,
+      "support": 750
+    },
+    {
+      "class_id": 3,
+      "class_name": "class_03",
+      "precision": 1.0,
+      "recall": 0.9555555555555556,
+      "f1": 0.9772727272727273,
+      "support": 450
+    },
+    {
+      "class_id": 4,
+      "class_name": "class_04",
+      "precision": 0.9829457364341085,
+      "recall": 0.9606060606060606,
+      "f1": 0.971647509578544,
+      "support": 660
+    },
+    {
+      "class_id": 5,
+      "class_name": "class_05",
+      "precision": 0.929745889387145,
+      "recall": 0.9873015873015873,
+      "f1": 0.9576597382602002,
+      "support": 630
+    },
+    {
+      "class_id": 6,
+      "class_name": "class_06",
+      "precision": 0.9933333333333333,
+      "recall": 0.9933333333333333,
+      "f1": 0.9933333333333333,
+      "support": 150
+    },
+    {
+      "class_id": 7,
+      "class_name": "class_07",
+      "precision": 0.9733924611973392,
+      "recall": 0.9755555555555555,
+      "f1": 0.9744728079911209,
+      "support": 450
+    },
+    {
+      "class_id": 8,
+      "class_name": "class_08",
+      "precision": 0.9790209790209791,
+      "recall": 0.9333333333333333,
+      "f1": 0.9556313993174061,
+      "support": 450
+    },
+    {
+      "class_id": 9,
+      "class_name": "class_09",
+      "precision": 1.0,
+      "recall": 0.9979166666666667,
+      "f1": 0.9989572471324296,
+      "support": 480
+    },
+    {
+      "class_id": 10,
+      "class_name": "class_10",
+      "precision": 0.996969696969697,
+      "recall": 0.996969696969697,
+      "f1": 0.996969696969697,
+      "support": 660
+    },
+    {
+      "class_id": 11,
+      "class_name": "class_11",
+      "precision": 0.9880952380952381,
+      "recall": 0.9880952380952381,
+      "f1": 0.9880952380952381,
+      "support": 420
+    },
+    {
+      "class_id": 12,
+      "class_name": "class_12",
+      "precision": 0.9940387481371088,
+      "recall": 0.9666666666666667,
+      "f1": 0.9801616458486407,
+      "support": 690
+    },
+    {
+      "class_id": 13,
+      "class_name": "class_13",
+      "precision": 0.9930458970792768,
+      "recall": 0.9916666666666667,
+      "f1": 0.9923558026407228,
+      "support": 720
+    },
+    {
+      "class_id": 14,
+      "class_name": "class_14",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 270
+    },
+    {
+      "class_id": 15,
+      "class_name": "class_15",
+      "precision": 1.0,
+      "recall": 0.9952380952380953,
+      "f1": 0.9976133651551313,
+      "support": 210
+    },
+    {
+      "class_id": 16,
+      "class_name": "class_16",
+      "precision": 0.9933774834437086,
+      "recall": 1.0,
+      "f1": 0.9966777408637874,
+      "support": 150
+    },
+    {
+      "class_id": 17,
+      "class_name": "class_17",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 360
+    },
+    {
+      "class_id": 18,
+      "class_name": "class_18",
+      "precision": 0.9971988795518207,
+      "recall": 0.9128205128205128,
+      "f1": 0.9531459170013388,
+      "support": 390
+    },
+    {
+      "class_id": 19,
+      "class_name": "class_19",
+      "precision": 0.9230769230769231,
+      "recall": 1.0,
+      "f1": 0.9600000000000001,
+      "support": 60
+    },
+    {
+      "class_id": 20,
+      "class_name": "class_20",
+      "precision": 0.86,
+      "recall": 0.9555555555555556,
+      "f1": 0.9052631578947369,
+      "support": 90
+    },
+    {
+      "class_id": 21,
+      "class_name": "class_21",
+      "precision": 0.896551724137931,
+      "recall": 0.8666666666666667,
+      "f1": 0.8813559322033899,
+      "support": 90
+    },
+    {
+      "class_id": 22,
+      "class_name": "class_22",
+      "precision": 0.9338842975206612,
+      "recall": 0.9416666666666667,
+      "f1": 0.9377593360995851,
+      "support": 120
+    },
+    {
+      "class_id": 23,
+      "class_name": "class_23",
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.967741935483871,
+      "support": 150
+    },
+    {
+      "class_id": 24,
+      "class_name": "class_24",
+      "precision": 0.8979591836734694,
+      "recall": 0.9777777777777777,
+      "f1": 0.9361702127659575,
+      "support": 90
+    },
+    {
+      "class_id": 25,
+      "class_name": "class_25",
+      "precision": 0.9741379310344828,
+      "recall": 0.9416666666666667,
+      "f1": 0.9576271186440678,
+      "support": 480
+    },
+    {
+      "class_id": 26,
+      "class_name": "class_26",
+      "precision": 0.9473684210526315,
+      "recall": 1.0,
+      "f1": 0.972972972972973,
+      "support": 180
+    },
+    {
+      "class_id": 27,
+      "class_name": "class_27",
+      "precision": 0.8823529411764706,
+      "recall": 1.0,
+      "f1": 0.9375,
+      "support": 60
+    },
+    {
+      "class_id": 28,
+      "class_name": "class_28",
+      "precision": 1.0,
+      "recall": 0.9933333333333333,
+      "f1": 0.9966555183946488,
+      "support": 150
+    },
+    {
+      "class_id": 29,
+      "class_name": "class_29",
+      "precision": 0.8490566037735849,
+      "recall": 1.0,
+      "f1": 0.9183673469387755,
+      "support": 90
+    },
+    {
+      "class_id": 30,
+      "class_name": "class_30",
+      "precision": 0.9637681159420289,
+      "recall": 0.8866666666666667,
+      "f1": 0.9236111111111112,
+      "support": 150
+    },
+    {
+      "class_id": 31,
+      "class_name": "class_31",
+      "precision": 0.9812734082397003,
+      "recall": 0.9703703703703703,
+      "f1": 0.9757914338919925,
+      "support": 270
+    },
+    {
+      "class_id": 32,
+      "class_name": "class_32",
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091,
+      "support": 60
+    },
+    {
+      "class_id": 33,
+      "class_name": "class_33",
+      "precision": 0.9502262443438914,
+      "recall": 1.0,
+      "f1": 0.974477958236659,
+      "support": 210
+    },
+    {
+      "class_id": 34,
+      "class_name": "class_34",
+      "precision": 0.9917355371900827,
+      "recall": 1.0,
+      "f1": 0.995850622406639,
+      "support": 120
+    },
+    {
+      "class_id": 35,
+      "class_name": "class_35",
+      "precision": 0.9973614775725593,
+      "recall": 0.9692307692307692,
+      "f1": 0.9830949284785436,
+      "support": 390
+    },
+    {
+      "class_id": 36,
+      "class_name": "class_36",
+      "precision": 0.9836065573770492,
+      "recall": 1.0,
+      "f1": 0.9917355371900827,
+      "support": 120
+    },
+    {
+      "class_id": 37,
+      "class_name": "class_37",
+      "precision": 0.9365079365079365,
+      "recall": 0.9833333333333333,
+      "f1": 0.9593495934959351,
+      "support": 60
+    },
+    {
+      "class_id": 38,
+      "class_name": "class_38",
+      "precision": 1.0,
+      "recall": 0.9594202898550724,
+      "f1": 0.9792899408284023,
+      "support": 690
+    },
+    {
+      "class_id": 39,
+      "class_name": "class_39",
+      "precision": 1.0,
+      "recall": 0.9222222222222223,
+      "f1": 0.9595375722543353,
+      "support": 90
+    },
+    {
+      "class_id": 40,
+      "class_name": "class_40",
+      "precision": 0.7391304347826086,
+      "recall": 0.9444444444444444,
+      "f1": 0.8292682926829269,
+      "support": 90
+    },
+    {
+      "class_id": 41,
+      "class_name": "class_41",
+      "precision": 0.8676470588235294,
+      "recall": 0.9833333333333333,
+      "f1": 0.9218749999999999,
+      "support": 60
+    },
+    {
+      "class_id": 42,
+      "class_name": "class_42",
+      "precision": 0.978021978021978,
+      "recall": 0.9888888888888889,
+      "f1": 0.9834254143646408,
+      "support": 90
+    }
+  ]
+}

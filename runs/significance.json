@@ -1,0 +1,49 @@
+{
+  "num_samples": 12630,
+  "positive_class": "correct prediction",
+  "note": "对同一测试集上的成对预测做双侧 McNemar 检验；a=基线正确而模型错误，b=基线错误而模型正确。",
+  "metrics": {
+    "tsr_base": {
+      "accuracy": 0.9814726840855107,
+      "macro_f1": 0.9751942167405738,
+      "correct": 12396,
+      "num_samples": 12630
+    },
+    "tsr_ms": {
+      "accuracy": 0.9832145684877276,
+      "macro_f1": 0.9747944795454717,
+      "correct": 12418,
+      "num_samples": 12630
+    },
+    "tsr_cbam": {
+      "accuracy": 0.9748218527315915,
+      "macro_f1": 0.9640035005948643,
+      "correct": 12312,
+      "num_samples": 12630
+    }
+  },
+  "pairs": [
+    {
+      "baseline": "tsr_base",
+      "model": "tsr_ms",
+      "base_correct": 12396,
+      "model_correct": 12418,
+      "discordant_base_only": 91,
+      "discordant_model_only": 113,
+      "accuracy_delta_pp": 0.17418844022168978,
+      "mcnemar_chi2": 2.161764705882353,
+      "mcnemar_exact_p": 0.1412935279054496
+    },
+    {
+      "baseline": "tsr_base",
+      "model": "tsr_cbam",
+      "base_correct": 12396,
+      "model_correct": 12312,
+      "discordant_base_only": 168,
+      "discordant_model_only": 84,
+      "accuracy_delta_pp": -0.6650831353919195,
+      "mcnemar_chi2": 27.33730158730159,
+      "mcnemar_exact_p": 1.3208024544750237e-07
+    }
+  ]
+}

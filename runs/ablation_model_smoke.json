@@ -1,0 +1,15 @@
+{
+  "image_size": 64,
+  "num_classes": 43,
+  "params": {
+    "TSR-BaseCNN": 1250059,
+    "TSR-MSNet": 1299211,
+    "TSR-CBAMNet": 1261331,
+    "TSR-CBAM-ChannelNet": 1260939,
+    "TSR-CBAM-SpatialNet": 1250451,
+    "TSR-CBAM-Stage4Net": 1258349,
+    "TSR-CBAM-Stage34Net": 1260495
+  },
+  "torch": "2.1.0+cu121",
+  "torchvision": "0.16.0+cu121"
+}

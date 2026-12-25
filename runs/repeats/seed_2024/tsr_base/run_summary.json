@@ -1,0 +1,81 @@
+{
+  "model": "TSR-BaseCNN",
+  "seed": 2024,
+  "num_params": 1250059,
+  "best_epoch": 28,
+  "selection_metric": "accuracy",
+  "best_val_score": 0.9986861861861862,
+  "stopped_early": false,
+  "config": {
+    "model": "tsr_base",
+    "data_root": "D:\\intelligence_system\\ClassDesign1\\data\\raw",
+    "train_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\train.csv",
+    "val_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\val.csv",
+    "test_csv": "D:\\intelligence_system\\ClassDesign1\\data\\gtsrb\\test.csv",
+    "num_classes": 43,
+    "img_size": 64,
+    "epochs": 30,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "optimizer": "adamw",
+    "scheduler": "cosine",
+    "label_smoothing": 0.1,
+    "dropout": 0.3,
+    "hidden_dim": 256,
+    "cbam_reduction": 16,
+    "widths": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "seed": 2024,
+    "num_workers": 0,
+    "device": "cuda",
+    "amp": true,
+    "deterministic": false,
+    "early_stop_patience": 8,
+    "selection_metric": "accuracy",
+    "train_subset_per_class": 200,
+    "val_subset_per_class": 0,
+    "skip_test": false,
+    "save_confusion_png": true,
+    "output_dir": "runs\\repeats\\seed_2024\\tsr_base"
+  },
+  "best_val": {
+    "loss": 0.07494131289981865,
+    "accuracy": 0.9986861861861862,
+    "macro_precision": 0.9993064704816293,
+    "macro_recall": 0.9993325489110372,
+    "macro_f1": 0.9993183966413501,
+    "weighted_precision": 0.9986902937802841,
+    "weighted_recall": 0.9986861861861862,
+    "weighted_f1": 0.9986862374276383,
+    "num_samples": 5328
+  },
+  "test": {
+    "loss": 0.1589092943324801,
+    "accuracy": 0.9837688044338876,
+    "macro_precision": 0.978876872965288,
+    "macro_recall": 0.9826248045573123,
+    "macro_f1": 0.9804083715690173,
+    "weighted_precision": 0.984233214304125,
+    "weighted_recall": 0.9837688044338876,
+    "weighted_f1": 0.9837930762205115,
+    "num_samples": 12630
+  },
+  "val_outputs": {
+    "metrics": "runs\\repeats\\seed_2024\\tsr_base\\val_metrics.json",
+    "report": "runs\\repeats\\seed_2024\\tsr_base\\val_report.csv",
+    "confusion_matrix": "runs\\repeats\\seed_2024\\tsr_base\\val_confusion_matrix.csv",
+    "confusion_matrix_png": "runs\\repeats\\seed_2024\\tsr_base\\val_confusion_matrix.png"
+  },
+  "test_outputs": {
+    "metrics": "runs\\repeats\\seed_2024\\tsr_base\\test_metrics.json",
+    "report": "runs\\repeats\\seed_2024\\tsr_base\\test_report.csv",
+    "confusion_matrix": "runs\\repeats\\seed_2024\\tsr_base\\test_confusion_matrix.csv",
+    "confusion_matrix_png": "runs\\repeats\\seed_2024\\tsr_base\\test_confusion_matrix.png"
+  },
+  "best_checkpoint": "runs\\repeats\\seed_2024\\tsr_base\\best.pt"
+}

@@ -1,0 +1,225 @@
+{
+  "seeds": [
+    42,
+    123,
+    2024
+  ],
+  "num_samples": 12630,
+  "note": "SE 多随机种子复验；seed=42 为首轮，seed=123/2024 为补跑。同一 seed 下 Base 与 SE 共享训练/验证清单、每类最多 200 张训练子集、初始化、数据顺序与增强随机性。主表使用训练保存值，配对 McNemar 使用统一重评估值；GPU 卷积非确定性可能造成个别边界样本差异。",
+  "runs": [
+    {
+      "seed": 42,
+      "model_key": "tsr_base",
+      "model": "TSR-BaseCNN",
+      "run_dir": "D:\\intelligence_system\\ClassDesign1\\runs\\tsr_base",
+      "num_params": 1250059,
+      "best_epoch": 27,
+      "val_acc": 0.9979354354354354,
+      "test_acc": 0.9814726840855107,
+      "test_macro_f1": 0.9751942167405738,
+      "test_weighted_f1": 0.9814702331508549,
+      "reeval_acc": 0.9815518606492478,
+      "reeval_macro_f1": 0.9752971304846896,
+      "reeval_correct": 12397
+    },
+    {
+      "seed": 42,
+      "model_key": "tsr_se",
+      "model": "TSR-SENet",
+      "run_dir": "D:\\intelligence_system\\ClassDesign1\\runs\\se\\seed_42\\tsr_se",
+      "num_params": 1260939,
+      "best_epoch": 25,
+      "val_acc": 0.9984984984984985,
+      "test_acc": 0.9844813935075217,
+      "test_macro_f1": 0.9798480141968309,
+      "test_weighted_f1": 0.9844941836835023,
+      "reeval_acc": 0.9844813935075217,
+      "reeval_macro_f1": 0.9798480141968309,
+      "reeval_correct": 12434
+    },
+    {
+      "seed": 123,
+      "model_key": "tsr_base",
+      "model": "TSR-BaseCNN",
+      "run_dir": "D:\\intelligence_system\\ClassDesign1\\runs\\repeats\\seed_123\\tsr_base",
+      "num_params": 1250059,
+      "best_epoch": 27,
+      "val_acc": 0.9986861861861862,
+      "test_acc": 0.9823436262866192,
+      "test_macro_f1": 0.9777863795066788,
+      "test_weighted_f1": 0.982472267684499,
+      "reeval_acc": 0.9824228028503563,
+      "reeval_macro_f1": 0.9778314352517068,
+      "reeval_correct": 12408
+    },
+    {
+      "seed": 123,
+      "model_key": "tsr_se",
+      "model": "TSR-SENet",
+      "run_dir": "D:\\intelligence_system\\ClassDesign1\\runs\\repeats\\seed_123\\tsr_se",
+      "num_params": 1260939,
+      "best_epoch": 28,
+      "val_acc": 0.9977477477477478,
+      "test_acc": 0.9840855106888361,
+      "test_macro_f1": 0.9797461063652547,
+      "test_weighted_f1": 0.9840852399339834,
+      "reeval_acc": 0.9840855106888361,
+      "reeval_macro_f1": 0.9797461063652547,
+      "reeval_correct": 12429
+    },
+    {
+      "seed": 2024,
+      "model_key": "tsr_base",
+      "model": "TSR-BaseCNN",
+      "run_dir": "D:\\intelligence_system\\ClassDesign1\\runs\\repeats\\seed_2024\\tsr_base",
+      "num_params": 1250059,
+      "best_epoch": 28,
+      "val_acc": 0.9986861861861862,
+      "test_acc": 0.9837688044338876,
+      "test_macro_f1": 0.9804083715690173,
+      "test_weighted_f1": 0.9837930762205115,
+      "reeval_acc": 0.9837688044338876,
+      "reeval_macro_f1": 0.9804083715690173,
+      "reeval_correct": 12425
+    },
+    {
+      "seed": 2024,
+      "model_key": "tsr_se",
+      "model": "TSR-SENet",
+      "run_dir": "D:\\intelligence_system\\ClassDesign1\\runs\\repeats\\seed_2024\\tsr_se",
+      "num_params": 1260939,
+      "best_epoch": 23,
+      "val_acc": 0.99756006006006,
+      "test_acc": 0.9808392715756136,
+      "test_macro_f1": 0.9713545957030271,
+      "test_weighted_f1": 0.9806850682291333,
+      "reeval_acc": 0.9808392715756136,
+      "reeval_macro_f1": 0.9713545957030271,
+      "reeval_correct": 12388
+    }
+  ],
+  "aggregates": [
+    {
+      "model_key": "tsr_base",
+      "model": "TSR-BaseCNN",
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "num_params": 1250059,
+      "val_acc": [
+        0.9984359359359359,
+        0.0004334461480402979
+      ],
+      "test_acc": [
+        0.9825283716020058,
+        0.0011591549884401083
+      ],
+      "test_macro_f1": [
+        0.9777963226054233,
+        0.0026070916348787053
+      ],
+      "test_weighted_f1": [
+        0.9825785256852885,
+        0.0011650613947821486
+      ],
+      "reeval_acc": [
+        0.9825811559778306,
+        0.0011169228804169442
+      ],
+      "reeval_macro_f1": [
+        0.9778456457684712,
+        0.002555650173560514
+      ],
+      "best_epoch": [
+        27.333333333333332,
+        0.5773502691896257
+      ]
+    },
+    {
+      "model_key": "tsr_se",
+      "model": "TSR-SENet",
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "num_params": 1260939,
+      "val_acc": [
+        0.9979354354354354,
+        0.0004965749457703726
+      ],
+      "test_acc": [
+        0.9831353919239905,
+        0.001998326122584962
+      ],
+      "test_macro_f1": [
+        0.9769829054217042,
+        0.004874525517273544
+      ],
+      "test_weighted_f1": [
+        0.983088163948873,
+        0.0020911624820279277
+      ],
+      "reeval_acc": [
+        0.9831353919239905,
+        0.001998326122584962
+      ],
+      "reeval_macro_f1": [
+        0.9769829054217042,
+        0.004874525517273544
+      ],
+      "best_epoch": [
+        25.333333333333332,
+        2.5166114784235836
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "seed": 42,
+      "model": "tsr_se",
+      "reference": "tsr_base",
+      "model_name": "TSR-SENet",
+      "reference_name": "TSR-BaseCNN",
+      "reference_correct": 12397,
+      "model_correct": 12434,
+      "discordant_reference_only": 76,
+      "discordant_model_only": 113,
+      "accuracy_delta_pp": 0.2929532858273909,
+      "mcnemar_chi2": 6.857142857142857,
+      "mcnemar_exact_p": 0.008653116386496577
+    },
+    {
+      "seed": 123,
+      "model": "tsr_se",
+      "reference": "tsr_base",
+      "model_name": "TSR-SENet",
+      "reference_name": "TSR-BaseCNN",
+      "reference_correct": 12408,
+      "model_correct": 12429,
+      "discordant_reference_only": 87,
+      "discordant_model_only": 108,
+      "accuracy_delta_pp": 0.1662707838479771,
+      "mcnemar_chi2": 2.051282051282051,
+      "mcnemar_exact_p": 0.15189443947043016
+    },
+    {
+      "seed": 2024,
+      "model": "tsr_se",
+      "reference": "tsr_base",
+      "model_name": "TSR-SENet",
+      "reference_name": "TSR-BaseCNN",
+      "reference_correct": 12425,
+      "model_correct": 12388,
+      "discordant_reference_only": 134,
+      "discordant_model_only": 97,
+      "accuracy_delta_pp": -0.292953285827402,
+      "mcnemar_chi2": 5.6103896103896105,
+      "mcnemar_exact_p": 0.017663498395802436
+    }
+  ]
+}
